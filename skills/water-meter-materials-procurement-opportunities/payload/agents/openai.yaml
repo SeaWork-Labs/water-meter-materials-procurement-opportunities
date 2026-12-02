@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "水表材料采购商机"
+display_name_en: "Water Meter Materials Procurement Opportunities"
+short_description: "水表材料首页快查，区分整表配件、供货安装与平台服务，按需核验规格资格，半年分析披露样本"
+description: "查询水表及已披露配套材料采购线索，区分机械、智能远传、超声水表、表箱接头配件、供货安装与抄表平台服务。默认全国近30天第1页，按需核验规格数量、通信接口、检定验收、交付和资格；分析默认近6个月，披露样本及金额口径，不把框架入围当实际订单、综合包内含当独立供货机会。"
+default_prompt: "使用 $water-meter-materials-procurement-opportunities 查询水表材料采购商机，默认全国近30天第1页，区分整表配件、供货安装和平台服务；按需核验规格数量、通信验收与资格，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天水表材料采购商机，先展示第1页，区分机械水表、智能远传水表及配套材料，列出采购阶段、匹配依据与待核验项。"
+- "核验我提供的水表采购公告，整理口径数量、计量与通信参数、供货安装边界、检定验收和资格要求，不补造型号、平台兼容或可投结论。"
+- "分析水表材料招中标情况，未指定时间时默认近6个月，分列水表类型、配件供货及安装平台服务，说明框架暂估、样本覆盖与金额口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find water meter materials procurement notices and awards in Jiangsu from the past 30 days, starting with page one and distinguishing mechanical meters, smart remote-reading meters and listed accessories, with procurement stage, matching evidence and unverified items."
+- "Check my water meter procurement notice for stated sizes and quantities, metering and communication parameters, supply and installation boundaries, verification, acceptance and qualifications without inventing models, platform compatibility or eligibility conclusions."
+- "Analyze water meter materials tenders and awards, defaulting to the past six calendar months when unspecified, separating meter types, accessories and installation or platform services, and disclosing framework estimates, sample coverage and amount definitions before offering a longer period."
+interface:
+  display_name: "水表材料采购商机"
+  short_description: "水表材料首页快查，区分整表配件、供货安装与平台服务，按需核验规格资格，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $water-meter-materials-procurement-opportunities 查询水表材料采购商机，默认全国近30天第1页，区分整表配件、供货安装和平台服务；按需核验规格数量、通信验收与资格，分析默认近6个月并说明样本限制。"
